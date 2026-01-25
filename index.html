@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAREER-X | Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <header class="container">
+        <div class="logo">CAREER-X</div>
+        <button id="theme-toggle" class="theme-toggle">
+            <ion-icon name="moon-outline"></ion-icon>
+        </button>
+    </header>
+
+    <main class="container">
+        <!-- Stats Dashboard -->
+        <section class="stats-grid" id="stats-dashboard">
+            <div class="glass stat-card">
+                <span class="stat-label">Total</span>
+                <span class="stat-number" id="stat-total">0</span>
+            </div>
+            <div class="glass stat-card">
+                <span class="stat-label">Eligible</span>
+                <span class="stat-number" id="stat-eligible">0</span>
+            </div>
+            <div class="glass stat-card">
+                <span class="stat-label">Applied</span>
+                <span class="stat-number" id="stat-applied">0</span>
+            </div>
+            <div class="glass stat-card">
+                <span class="stat-label">In Progress</span>
+                <span class="stat-number" id="stat-interview">0</span>
+            </div>
+        </section>
+
+        <div class="main-grid">
+            <!-- Sidebar: Profile & Add Form -->
+            <aside class="sidebar">
+                
+                <!-- Profile Section -->
+                <div class="glass form-card" style="margin-bottom: 2rem;">
+                    <h2><ion-icon name="person-circle-outline"></ion-icon> My Profile</h2>
+                    <form id="profile-form">
+                        <div class="form-group">
+                            <label>Branch</label>
+                            <input type="text" id="profile-branch" class="form-input" placeholder="e.g. CSE" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Current CGPA</label>
+                            <input type="number" id="profile-cgpa" class="form-input" step="0.01" placeholder="e.g. 8.5" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Profile</button>
+                    </form>
+                </div>
+
+                <!-- Add Opportunity Form -->
+                <div class="glass form-card">
+                    <h2><ion-icon name="add-circle-outline"></ion-icon> Add New</h2>
+                    <form id="add-form">
+                        <div class="form-group">
+                            <label>Company Name</label>
+                            <input type="text" id="opp-company" class="form-input" placeholder="e.g. Google" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Role</label>
+                            <select id="opp-role" class="form-select">
+                                <option value="Placement">Placement (Full Time)</option>
+                                <option value="Internship">Internship</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Min CGPA</label>
+                            <input type="number" id="opp-cgpa" class="form-input" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Eligible Branches</label>
+                            <input type="text" id="opp-branches" class="form-input" placeholder="e.g. CSE, ECE or All" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Deadline</label>
+                            <input type="date" id="opp-deadline" class="form-input">
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <ion-icon name="save-outline"></ion-icon> Save Opportunity
+                        </button>
+                    </form>
+                </div>
+
+            </aside>
+
+            <!-- Content: Filters & List -->
+            <section class="content">
+                
+                <!-- Filters -->
+                <div class="glass filters-bar" style="padding: 1rem;">
+                    <div class="search-box">
+                        <ion-icon name="search-outline"></ion-icon>
+                        <input type="text" id="search-input" class="form-input" placeholder="Search companies...">
+                    </div>
+                    <select id="filter-status" class="form-select" style="width: auto;">
+                        <option value="All">All Status</option>
+                        <option value="To Apply">To Apply</option>
+                        <option value="Applied">Applied</option>
+                        <option value="Interview">Interview</option>
+                        <option value="Selected">Selected</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+                    <select id="filter-eligibility" class="form-select" style="width: auto;">
+                        <option value="All">All Eligibility</option>
+                        <option value="Eligible">Eligible Only</option>
+                        <option value="Not Eligible">Not Eligible</option>
+                    </select>
+                </div>
+
+                <!-- Opportunities Grid -->
+                <div id="opportunities-grid" class="opportunities-grid">
+                    <!-- Cards will be injected here -->
+                </div>
+
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="storage.js"></script>
+    <script src="eligibility.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
