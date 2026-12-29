@@ -55,4 +55,3 @@ Since this is a static web application, you don't need any complex backend or bu
 
 ---
 
-Made with ❤️ for Career Success.
