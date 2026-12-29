@@ -2,7 +2,7 @@
 
 CAREER-X is a comprehensive placement tracking dashboard designed to help students manage their job applications efficiently. It allows users to track opportunities, check their eligibility automatically, and monitor their application status in real-time.
 
-## 🚀 Features
+##  Features
 
 - **Profile Management**: Set your Branch and CGPA to automatically calculate eligibility.
 - **Opportunity Tacker**: Add and manage job listings with details like Company Name, Role, CGPA Cutoff, and Deadline.
@@ -12,7 +12,7 @@ CAREER-X is a comprehensive placement tracking dashboard designed to help studen
 - **Dark Mode**: Built-in dark/light mode toggle for comfortable viewing.
 - **Local Storage**: All data is saved locally on your browser, so you don't lose progress on refresh.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5**: Semantic structure.
 - **CSS3**: Modern styling with Flexbox/Grid, Glassmorphism effects, and responsive design.
@@ -47,7 +47,7 @@ Since this is a static web application, you don't need any complex backend or bu
 3.  **Track Status**: Use the status dropdown on job cards to change status (e.g., from "To Apply" to "Applied").
 4.  **Delete**: Click the trash icon to remove an expired or incorrect entry.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - [ ] detailed analytics and charts.
 - [ ] Export data to CSV/PDF.
